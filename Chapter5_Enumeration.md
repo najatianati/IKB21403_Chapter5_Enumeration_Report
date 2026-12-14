@@ -423,7 +423,7 @@ A failed zone transfer is the expected secure outcome. DNS administrators should
 
 **Screenshot evidence**
 
-<p align="center"><img src="Evidence/Figures/Figure_044_Challenge_15_01.png" alt="Figure 44. Challenge 15: DNS Zone Transfer – screenshot evidence 1." width="720"></p>
+<p align="center"><img src="Evidence/Figures/Figure_044_Challenge_15_02.png" alt="Figure 44. Challenge 15: DNS Zone Transfer – screenshot evidence 1." width="720"></p>
 <p align="center"><em>Figure 44. Challenge 15: DNS Zone Transfer – screenshot evidence 1.</em></p>
 
 ### Challenge 16 – Version Detection
@@ -588,8 +588,6 @@ Correlating results helps identify relationships between exposed accounts, share
 | SMB (139/tcp, 445/tcp) | guest / anonymous | WORKGROUP | Samba enumeration identified the host/workgroup and SMB share information. |
 | NFS / RPC (111/tcp, 2049/tcp) | root / unauthenticated mount | * (all hosts) | showmount and rpcinfo identified the root export and related NFS/RPC services. |
 | Nmap version scan | service daemons | Linux / Ubuntu | vsftpd, Apache and MySQL banners helped identify the target platform and services. |
-
-> Evidence note: No separate screenshot was embedded for this challenge in the supplied task document. The result is documented using the supplied text/table evidence; no screenshot has been invented.
 
 ### Challenge 23 – DNS Cache Snooping
 
@@ -842,63 +840,63 @@ The target presents significant exposure through legacy services and broad file-
 
 **Screenshot evidence**
 
-<p align="center"><img src="Evidence/Figures/Figure_092_Challenge_30_01.png" alt="Figure 92. Challenge 30: Final CTF Enumeration – screenshot evidence 1." width="720"></p>
+<p align="center"><img src="Evidence/Figures/Figure_074_Challenge_26_01.png" alt="Figure 92. Challenge 30: Final CTF Enumeration – screenshot evidence 1." width="720"></p>
 <p align="center"><em>Figure 92. Challenge 30: Final CTF Enumeration – screenshot evidence 1.</em></p>
 
-<p align="center"><img src="Evidence/Figures/Figure_093_Challenge_30_02.png" alt="Figure 93. Challenge 30: Final CTF Enumeration – screenshot evidence 2." width="720"></p>
+<p align="center"><img src="Evidence/Figures/Figure_074_Challenge_26_01.png" alt="Figure 93. Challenge 30: Final CTF Enumeration – screenshot evidence 2." width="720"></p>
 <p align="center"><em>Figure 93. Challenge 30: Final CTF Enumeration – screenshot evidence 2.</em></p>
 
-<p align="center"><img src="Evidence/Figures/Figure_094_Challenge_30_03.png" alt="Figure 94. Challenge 30: Final CTF Enumeration – screenshot evidence 3." width="720"></p>
+<p align="center"><img src="Evidence/Figures/Figure_075_Challenge_26_02.png" alt="Figure 94. Challenge 30: Final CTF Enumeration – screenshot evidence 3." width="720"></p>
 <p align="center"><em>Figure 94. Challenge 30: Final CTF Enumeration – screenshot evidence 3.</em></p>
 
-<p align="center"><img src="Evidence/Figures/Figure_095_Challenge_30_04.png" alt="Figure 95. Challenge 30: Final CTF Enumeration – screenshot evidence 4." width="720"></p>
+<p align="center"><img src="Evidence/Figures/Figure_078_Challenge_26_05.png" alt="Figure 95. Challenge 30: Final CTF Enumeration – screenshot evidence 4." width="720"></p>
 <p align="center"><em>Figure 95. Challenge 30: Final CTF Enumeration – screenshot evidence 4.</em></p>
 
-<p align="center"><img src="Evidence/Figures/Figure_096_Challenge_30_05.png" alt="Figure 96. Challenge 30: Final CTF Enumeration – screenshot evidence 5." width="720"></p>
+<p align="center"><img src="Evidence/Figures/Figure_081_Challenge_26_08.png" alt="Figure 96. Challenge 30: Final CTF Enumeration – screenshot evidence 5." width="720"></p>
 <p align="center"><em>Figure 96. Challenge 30: Final CTF Enumeration – screenshot evidence 5.</em></p>
 
-<p align="center"><img src="Evidence/Figures/Figure_097_Challenge_30_06.png" alt="Figure 97. Challenge 30: Final CTF Enumeration – screenshot evidence 6." width="720"></p>
+<p align="center"><img src="Evidence/Figures/Figure_079_Challenge_26_06.png" alt="Figure 97. Challenge 30: Final CTF Enumeration – screenshot evidence 6." width="720"></p>
 <p align="center"><em>Figure 97. Challenge 30: Final CTF Enumeration – screenshot evidence 6.</em></p>
 
-<p align="center"><img src="Evidence/Figures/Figure_098_Challenge_30_07.png" alt="Figure 98. Challenge 30: Final CTF Enumeration – screenshot evidence 7." width="720"></p>
+<p align="center"><img src="Evidence/Figures/Figure_076_Challenge_26_03.png" alt="Figure 98. Challenge 30: Final CTF Enumeration – screenshot evidence 7." width="720"></p>
 <p align="center"><em>Figure 98. Challenge 30: Final CTF Enumeration – screenshot evidence 7.</em></p>
 
-<p align="center"><img src="Evidence/Figures/Figure_099_Challenge_30_08.png" alt="Figure 99. Challenge 30: Final CTF Enumeration – screenshot evidence 8." width="720"></p>
+<p align="center"><img src="Evidence/Figures/Figure_077_Challenge_26_04.png" alt="Figure 99. Challenge 30: Final CTF Enumeration – screenshot evidence 8." width="720"></p>
 <p align="center"><em>Figure 99. Challenge 30: Final CTF Enumeration – screenshot evidence 8.</em></p>
 
-<p align="center"><img src="Evidence/Figures/Figure_100_Challenge_30_09.png" alt="Figure 100. Challenge 30: Final CTF Enumeration – screenshot evidence 9." width="720"></p>
+<p align="center"><img src="Evidence/Figures/Figure_090_Challenge_29_01.png" alt="Figure 100. Challenge 30: Final CTF Enumeration – screenshot evidence 9." width="720"></p>
 <p align="center"><em>Figure 100. Challenge 30: Final CTF Enumeration – screenshot evidence 9.</em></p>
 
-<p align="center"><img src="Evidence/Figures/Figure_101_Challenge_30_10.png" alt="Figure 101. Challenge 30: Final CTF Enumeration – screenshot evidence 10." width="720"></p>
+<p align="center"><img src="Evidence/Figures/Figure_091_Challenge_29_02.png" alt="Figure 101. Challenge 30: Final CTF Enumeration – screenshot evidence 10." width="720"></p>
 <p align="center"><em>Figure 101. Challenge 30: Final CTF Enumeration – screenshot evidence 10.</em></p>
 
-<p align="center"><img src="Evidence/Figures/Figure_102_Challenge_30_11.png" alt="Figure 102. Challenge 30: Final CTF Enumeration – screenshot evidence 11." width="720"></p>
+<p align="center"><img src="Evidence/Figures/Figure_072_Challenge_25_01.png" alt="Figure 102. Challenge 30: Final CTF Enumeration – screenshot evidence 11." width="720"></p>
 <p align="center"><em>Figure 102. Challenge 30: Final CTF Enumeration – screenshot evidence 11.</em></p>
 
-<p align="center"><img src="Evidence/Figures/Figure_103_Challenge_30_12.png" alt="Figure 103. Challenge 30: Final CTF Enumeration – screenshot evidence 12." width="720"></p>
+<p align="center"><img src="Evidence/Figures/Figure_073_Challenge_25_02.png" alt="Figure 103. Challenge 30: Final CTF Enumeration – screenshot evidence 12." width="720"></p>
 <p align="center"><em>Figure 103. Challenge 30: Final CTF Enumeration – screenshot evidence 12.</em></p>
 
-<p align="center"><img src="Evidence/Figures/Figure_104_Challenge_30_13.png" alt="Figure 104. Challenge 30: Final CTF Enumeration – screenshot evidence 13." width="720"></p>
+<p align="center"><img src="Evidence/Figures/Figure_082_Challenge_27_01.png" alt="Figure 104. Challenge 30: Final CTF Enumeration – screenshot evidence 13." width="720"></p>
 <p align="center"><em>Figure 104. Challenge 30: Final CTF Enumeration – screenshot evidence 13.</em></p>
 
-<p align="center"><img src="Evidence/Figures/Figure_105_Challenge_30_14.png" alt="Figure 105. Challenge 30: Final CTF Enumeration – screenshot evidence 14." width="720"></p>
+<p align="center"><img src="Evidence/Figures/Figure_083_Challenge_27_02.png" alt="Figure 105. Challenge 30: Final CTF Enumeration – screenshot evidence 14." width="720"></p>
 <p align="center"><em>Figure 105. Challenge 30: Final CTF Enumeration – screenshot evidence 14.</em></p>
 
-<p align="center"><img src="Evidence/Figures/Figure_106_Challenge_30_15.png" alt="Figure 106. Challenge 30: Final CTF Enumeration – screenshot evidence 15." width="720"></p>
+<p align="center"><img src="Evidence/Figures/Figure_084_Challenge_27_03.png" alt="Figure 106. Challenge 30: Final CTF Enumeration – screenshot evidence 15." width="720"></p>
 <p align="center"><em>Figure 106. Challenge 30: Final CTF Enumeration – screenshot evidence 15.</em></p>
 
-<p align="center"><img src="Evidence/Figures/Figure_107_Challenge_30_16.png" alt="Figure 107. Challenge 30: Final CTF Enumeration – screenshot evidence 16." width="720"></p>
+<p align="center"><img src="Evidence/Figures/Figure_085_Challenge_27_04.png" alt="Figure 107. Challenge 30: Final CTF Enumeration – screenshot evidence 16." width="720"></p>
 <p align="center"><em>Figure 107. Challenge 30: Final CTF Enumeration – screenshot evidence 16.</em></p>
 
-<p align="center"><img src="Evidence/Figures/Figure_108_Challenge_30_17.png" alt="Figure 108. Challenge 30: Final CTF Enumeration – screenshot evidence 17." width="720"></p>
+<p align="center"><img src="Evidence/Figures/Figure_086_Challenge_28_01.png" alt="Figure 108. Challenge 30: Final CTF Enumeration – screenshot evidence 17." width="720"></p>
 <p align="center"><em>Figure 108. Challenge 30: Final CTF Enumeration – screenshot evidence 17.</em></p>
 
-<p align="center"><img src="Evidence/Figures/Figure_109_Challenge_30_18.png" alt="Figure 109. Challenge 30: Final CTF Enumeration – screenshot evidence 18." width="720"></p>
+<p align="center"><img src="Evidence/Figures/Figure_026_Challenge_08_06.png" alt="Figure 109. Challenge 30: Final CTF Enumeration – screenshot evidence 18." width="720"></p>
 <p align="center"><em>Figure 109. Challenge 30: Final CTF Enumeration – screenshot evidence 18.</em></p>
 
-<p align="center"><img src="Evidence/Figures/Figure_110_Challenge_30_19.png" alt="Figure 110. Challenge 30: Final CTF Enumeration – screenshot evidence 19." width="720"></p>
+<p align="center"><img src="Evidence/Figures/Figure_025_Challenge_08_05.png" alt="Figure 110. Challenge 30: Final CTF Enumeration – screenshot evidence 19." width="720"></p>
 <p align="center"><em>Figure 110. Challenge 30: Final CTF Enumeration – screenshot evidence 19.</em></p>
 
-<p align="center"><img src="Evidence/Figures/Figure_111_Challenge_30_20.png" alt="Figure 111. Challenge 30: Final CTF Enumeration – screenshot evidence 20." width="720"></p>
+<p align="center"><img src="Evidence/Figures/Figure_027_Challenge_08_07.png" alt="Figure 111. Challenge 30: Final CTF Enumeration – screenshot evidence 20." width="720"></p>
 <p align="center"><em>Figure 111. Challenge 30: Final CTF Enumeration – screenshot evidence 20.</em></p>
 
