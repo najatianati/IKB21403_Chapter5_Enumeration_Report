@@ -71,7 +71,7 @@ The lab followed a structured enumeration process consisting of three main secti
 
 All 30 challenges, including their objectives, procedures, commands, results, interpretations, security significance and screenshot evidence, are documented in the Markdown report.
 
-**[Full Lab 7 Report (`Lab_C5_Enumeration_Report.md`)](./Lab_C5_Enumeration_Report.md)**
+**[Full Lab 7 Report (`Lab_C5_Enumeration_Report.md`)](./Chapter5_Enumeration_Report.md)**
 
 The screenshot evidence is organized in the following directory:
 
